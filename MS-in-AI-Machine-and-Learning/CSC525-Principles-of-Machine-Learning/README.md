@@ -8,16 +8,28 @@ Created date: 11/12/2026
 
 ---
 
-Project Description:    
+## Project Description:    
 This repository is a collection of assignments from CSC525 – Principles of Machine Learning - CSU Global.  
 
-**CSC525 - Principles of Machine Learning**   
+### CSC525 - Principles of Machine Learning   
 
-[...]
+**Course Prerequisite Knowledge:**  
+
+In this course, students will examine concepts and theories in machine learning. Students will explore foundational topics that include: supervised and unsupervised learning, learning theory, reinforcement learning, and adaptive control. Students will gain an understanding of applications of machine learning in areas of data mining, human-computer interaction, natural language processing, and computer vision.
+
+**Course Description:**
+
+This course will introduce you to Machine Learning (ML) and its applications, and get you started with the basics of developing your own ML-based solutions to a variety of problems. You will learn what types of problems ML can solve and how to categorize them. Additionally, you will receive an introduction to techniques that will help address these different problems. Most importantly, you will have opportunities to practice with the tools and mathematical concepts, which you will need to start programming your own ML applications. 
 
 **Course Learning Outcomes:**     
 
-[...]
+1. Identify applications of machine learning for various areas.
+2. Select appropriate machine learning techniques for a given scenario.
+3. Identify the characteristics of a given dataset for solving a machine learning problem.
+4. Implement machine learning techniques for a given application.
+5. Apply learning theory techniques for a given scenario.
+6. Compare strategies to solve an adaptive control problem for a given scenario.
+7. Implement a solution to solve an unsupervised learning problem. 
 
 ---
 
