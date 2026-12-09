@@ -27,9 +27,11 @@ This repository contains coursework and projects from my Master of Science in Ar
 ---
 
 Requirements:  
+
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat\&logo=python\&logoColor=white)](https://www.python.org/downloads/)
 [![TensorFlow 2.21.0](https://img.shields.io/badge/TensorFlow-2.21.0-FF6F00?style=flat\&logo=tensorflow\&logoColor=white)](https://www.tensorflow.org/)
 [![PyTorch 2.13.0](https://img.shields.io/badge/PyTorch-2.13.0-EE4C2C?style=flat\&logo=pytorch\&logoColor=white)](https://pytorch.org/)
+[![torchvision 0.29.2](https://img.shields.io/badge/torchvision-0.29.2-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://docs.pytorch.org/vision/stable/index.html)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)](https://numpy.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)](https://pandas.pydata.org/)
 [![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=flat\&logo=jupyter\&logoColor=white)](https://jupyter.org/)
