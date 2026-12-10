@@ -3,7 +3,7 @@
 **Program:** [Module2_CTA_Option1.py](Module2_CTA_Option1.py)  
 
 **Date:** 11/29/2026  
-**Grade:** 
+**Grade:** 100% | A
 
 ---
 
